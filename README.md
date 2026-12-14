@@ -6,7 +6,7 @@
 
 ### An AI-Driven Framework for Ecological Conservation and Public Safety on the Narmada River
 
-</div> 
+</div>
 
 ---
 
